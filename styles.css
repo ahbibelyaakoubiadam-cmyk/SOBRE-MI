@@ -47,4 +47,51 @@ nav a {
 }
 
 /* APARTADOS */
- 
+
+main {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    padding: 50px;
+    margin-top: 30px;
+    min-height: 350px;
+    border-radius: 10px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #202b38;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+section li {
+    font-size: 18px;
+    margin: 15px;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #202b38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+.boton-inicio {
+    display: block;
+    text-align: right;
+}
+
+.boton-inicio img {
+    width: 45px;
+    height: 45px;
+}
